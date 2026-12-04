@@ -1,5 +1,9 @@
+const role = 'Product Leader';
+
 export const site = {
   title: 'Peter J. A. Marino',
+  role,
+  linkedin: 'https://www.linkedin.com/in/pjmarz/',
   description:
-    'Professional home page for Peter J. A. Marino, focused on product management, automation, AI, and cloud computing.',
+    `Peter J. A. Marino is a ${role} working across enterprise automation, applied AI, and federal IT modernization.`,
 };

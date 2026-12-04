@@ -13,13 +13,13 @@ export type Project = {
 export const projects: Project[] = [
   {
     title: 'LUMINAL',
-    tagline: 'self-hosted AI automation platform',
+    tagline: 'home automation and scheduled workflows',
     category: 'technical',
     href: 'https://github.com/pjmarz/LUMINAL',
     notes: [
-      'runs on a dedicated Proxmox VM with GPU passthrough, split into two areas: Automation and Midnight, a custom AI chatbot',
-      'Automation, n8n for workflow orchestration, paired with Home Assistant and Bilbo, a voice assistant running the same Ollama model that powers Midnight',
-      'Midnight, a fine-tuned gemma4:e4b served via Ollama and OpenWebUI, with Qdrant for vector search and Cloudflare Access SSO (Google OAuth) at the front door',
+      'Home Assistant runs household automations and Bilbo, a voice assistant powered by OpenAI',
+      'Matter Server connects Home Assistant to Matter devices',
+      'n8n schedules Plex maintenance requests and reports the servers’ responses to Discord',
     ],
   },
   {

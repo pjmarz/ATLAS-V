@@ -1,5 +1,6 @@
 ---
 import { Font } from 'astro:assets';
+import { site } from '../data/site';
 
 interface Props {
   title?: string;
@@ -19,8 +20,8 @@ const personSchema = {
   '@type': 'Person',
   name: 'Peter J. A. Marino',
   url: 'https://peterjamarino.com/',
-  jobTitle: 'Senior Product Manager',
-  sameAs: ['https://linkedin.com/in/pjmarz', 'https://github.com/pjmarz'],
+  jobTitle: site.role,
+  sameAs: [site.linkedin, 'https://github.com/pjmarz'],
 };
 ---
 
