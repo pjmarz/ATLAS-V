@@ -67,7 +67,7 @@ npm run build     # static output in site/dist
 npm run preview   # serve the built output
 ```
 
-Node 22.23.4 or newer. CI and deployment builds use Node 22.23.5.
+Node 22.23.4 or newer. CI and deployment builds use Node 22.23.5. `npm run build` checks that each project PDF in `public/artifacts/initiatives/` is linked from the homepage and appears unchanged in the build.
 
 ## 📁 Layout
 
