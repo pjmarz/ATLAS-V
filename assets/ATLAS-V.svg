@@ -1,33 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="240" viewBox="0 0 720 240" role="img" aria-label="ATLAS-V">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 286" width="1200" height="286" role="img" aria-label="ATLAS-V">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1a1714"/>
-      <stop offset="1" stop-color="#0e0c0a"/>
-    </linearGradient>
-    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#f3efe6"/>
-      <stop offset="1" stop-color="#cdbfa6"/>
-    </linearGradient>
-    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#cdbfa6" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#cdbfa6" stop-opacity="0.15"/>
+    <radialGradient id="sky" cx="78%" cy="35%" r="78%">
+      <stop stop-color="#3f342a"/><stop offset=".46" stop-color="#211f20"/><stop offset="1" stop-color="#111318"/>
+    </radialGradient>
+    <radialGradient id="globe" cx=".18" cy=".17" r=".82">
+      <stop stop-color="#9b7755"/><stop offset=".5" stop-color="#49392d"/><stop offset="1" stop-color="#171619"/>
+    </radialGradient>
+    <linearGradient id="wire" x2=".8" y2=".75">
+      <stop stop-color="#fff1ca"/><stop offset="1" stop-color="#947755"/>
     </linearGradient>
   </defs>
-  <rect width="720" height="240" rx="18" fill="url(#bg)"/>
-  <g fill="#f3efe6" opacity="0.5">
-    <circle cx="70" cy="46" r="1.1"/><circle cx="140" cy="88" r="0.8"/><circle cx="215" cy="30" r="1.0"/>
-    <circle cx="300" cy="62" r="0.7"/><circle cx="402" cy="26" r="1.1"/><circle cx="486" cy="70" r="0.8"/>
-    <circle cx="556" cy="38" r="0.9"/><circle cx="672" cy="110" r="1.0"/><circle cx="46" cy="150" r="0.8"/>
-    <circle cx="640" cy="196" r="0.9"/><circle cx="118" cy="204" r="0.7"/>
+  <rect width="1200" height="286" rx="18" fill="url(#sky)"/>
+  <text x="95" y="181" font-family="Georgia, 'Times New Roman', serif" font-size="112" letter-spacing="14" fill="#f6ebd7">ATLAS-V</text>
+  <g transform="translate(924 143) rotate(-22)" stroke="#e1bd84" fill="none">
+    <circle r="205" opacity=".18"/><circle r="132" opacity=".38" stroke-dasharray="2 6"/>
+    <ellipse rx="239" ry="51"/>
+    <circle r="104" fill="url(#globe)"/>
+    <g stroke="url(#wire)" transform="rotate(42)">
+      <ellipse rx="98" ry="104"/><ellipse rx="83" ry="104"/><ellipse rx="60" ry="104"/><ellipse rx="31" ry="104"/>
+      <path d="M0 -104V104M-104 0Q0 41 104 0M-101 -25Q0 15 101 -25M-92 -49Q0 -12 92 -49M-76 -71Q0 -39 76 -71M-52 -90Q0 -68 52 -90M-101 25Q0 65 101 25M-92 49Q0 86 92 49M-76 71Q0 102 76 71M-52 90Q0 109 52 90"/>
+    </g>
+    <path d="M-239 0a239 51 0 0 0 478 0" stroke="#ffdfab" stroke-width="2"/>
+    <circle cx="-191" cy="30.66" r="7" fill="#fff0ce"/><circle cx="132" r="4" fill="#d4a96a"/>
   </g>
-  <g transform="translate(600 120)" fill="none" stroke="url(#ring)" stroke-width="1.4">
-    <ellipse rx="64" ry="18" transform="rotate(-22)"/>
-    <ellipse rx="40" ry="11" transform="rotate(-22)" opacity="0.6"/>
-    <circle r="7" fill="#f3efe6" stroke="none" opacity="0.95"/>
-    <circle cx="58" cy="-22" r="2.4" fill="#f3efe6" stroke="none"/>
-  </g>
-  <text x="300" y="130" text-anchor="middle" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="82" letter-spacing="12" fill="url(#ink)">ATLAS-V</text>
-  <text x="300" y="164" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" letter-spacing="6" fill="#9a8f7c">OFF THIS WORLD</text>
-  <line x1="150" y1="188" x2="450" y2="188" stroke="#cdbfa6" stroke-opacity="0.35" stroke-width="1"/>
-  <text x="300" y="212" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12" letter-spacing="2" fill="#7f7565">peterjamarino.com</text>
 </svg>
